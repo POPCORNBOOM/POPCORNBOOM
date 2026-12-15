@@ -16,16 +16,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 46.5mb of code in 6039 edited files across 1078 commits</small>
+                <small>estimation from 46.5mb of code in 6071 edited files across 1083 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="151.57791439756735" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="151.57791439756735" y="0" width="135.29258799265241" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="286.87050239021977" y="0" width="89.20484838915682" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="376.0753507793766" y="0" width="83.92464922062341" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="151.28770305376892" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="151.28770305376892" y="0" width="134.9784085825023" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="286.2661116362712" y="0" width="89.95431364918232" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="376.2204252854535" y="0" width="83.77957471454646" height="8" fill="#41b883"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>55.3k lines</div>
+                                <div>55.4k lines</div>
                                 <div>2.34 MB</div>
                             </small>
                         </div>
@@ -49,8 +49,8 @@
                                 Rust
                             </div>
                             <small>
-                                <div>34.6k lines</div>
-                                <div>1.38 MB</div>
+                                <div>34.9k lines</div>
+                                <div>1.39 MB</div>
                             </small>
                         </div>
                     </section>
